@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784124279.4159353,
+            "stop": 1784124279.4297557
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_success_criterion_1_json_schema",
+                "status": "passed",
+                "duration": 0.00036058400000005264,
+                "start": 1784124279.4243722,
+                "stop": 1784124279.4248753,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_2_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00041312600000065203,
+                "start": 1784124279.4249823,
+                "stop": 1784124279.4288526,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_success_criterion_2_total_requests() -> None:\n        \"\"\"Success criterion 2: total_requests equals the number of non-empty log entries.\"\"\"\n        report = load_report()\n>       assert report[\"total_requests\"] == 6\nE       assert 7 == 6\n\n/tests/test_outputs.py:29: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_3_unique_ips",
+                "status": "passed",
+                "duration": 0.0002680419999991912,
+                "start": 1784124279.4289377,
+                "stop": 1784124279.429287,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_4_top_path",
+                "status": "passed",
+                "duration": 0.00022258200000013773,
+                "start": 1784124279.4293506,
+                "stop": 1784124279.4296427,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
